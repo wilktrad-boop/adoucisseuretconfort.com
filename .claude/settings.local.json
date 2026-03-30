@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:web.archive.org)",
+      "mcp__cuik__get_keyword_ideas"
+    ]
+  }
+}
