@@ -2,7 +2,15 @@
   "permissions": {
     "allow": [
       "WebFetch(domain:web.archive.org)",
-      "mcp__cuik__get_keyword_ideas"
+      "mcp__cuik__get_keyword_ideas",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(rm -f public/images/articles/*.webp)",
+      "Bash(REPLICATE_API_TOKEN=* npx tsx scripts/generate-images.ts)",
+      "Bash(ls public/images/articles/*.webp)",
+      "Bash(gh auth:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(gh repo:*)"
     ]
   }
 }
