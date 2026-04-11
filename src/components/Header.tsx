@@ -8,6 +8,7 @@ const navLinks = [
   { name: "Plomberie", href: "/blog?cat=plomberie" },
   { name: "Chauffage", href: "/blog?cat=chauffage" },
   { name: "Maison", href: "/blog?cat=maison" },
+  { name: "Services", href: "/services" },
   { name: "Blog", href: "/blog" },
   { name: "Contact", href: "/contact" },
 ];
@@ -63,6 +64,12 @@ export default function Header() {
                 {link.name}
               </Link>
             ))}
+            <Link
+              href="/devis"
+              className="ml-2 text-sm font-bold bg-water-600 text-white px-4 py-2 rounded-lg hover:bg-water-700 transition-colors"
+            >
+              Devis gratuit
+            </Link>
           </nav>
 
           {/* Mobile toggle */}
@@ -94,6 +101,13 @@ export default function Header() {
                 {link.name}
               </Link>
             ))}
+            <Link
+              href="/devis"
+              className="block mt-2 text-sm font-bold bg-water-600 text-white px-3 py-2.5 rounded-lg hover:bg-water-700 transition-colors text-center"
+              onClick={() => setMobileOpen(false)}
+            >
+              Devis gratuit
+            </Link>
           </nav>
         )}
       </div>
