@@ -4,11 +4,10 @@ import Link from "next/link";
 import { useState } from "react";
 
 const navLinks = [
-  { name: "Adoucisseurs", href: "/blog?cat=adoucisseur" },
-  { name: "Plomberie", href: "/blog?cat=plomberie" },
-  { name: "Chauffage", href: "/blog?cat=chauffage" },
-  { name: "Maison", href: "/blog?cat=maison" },
+  { name: "Diagnostic", href: "/diagnostic" },
   { name: "Services", href: "/services" },
+  { name: "Zones", href: "/zone-intervention" },
+  { name: "FAQ", href: "/faq" },
   { name: "Blog", href: "/blog" },
   { name: "Contact", href: "/contact" },
 ];
