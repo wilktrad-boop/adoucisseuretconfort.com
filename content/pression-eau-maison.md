@@ -33,7 +33,7 @@ Dans certains quartiers ou maisons en hauteur, la pression du réseau public est
 
 ### Cause 2 : canalisations entartrées ou corrodées
 
-Des canalisations anciennes (acier galvanisé) ou fortement entartrées réduisent la section de passage et donc le débit. C'est fréquent dans les maisons de plus de 30 ans avec une eau très calcaire.
+Des canalisations anciennes (acier galvanisé) ou fortement entartrées réduisent la section de passage et donc le débit. C'est fréquent dans les maisons de plus de 30 ans avec [une eau très calcaire](/blog/eau-calcaire-solutions-traitement).
 
 **Solution** : détartrage des canalisations ou remplacement (cuivre, multicouche, PER).
 
@@ -69,8 +69,8 @@ Un **surpresseur** est une pompe qui augmente la pression d'eau dans votre insta
 Une pression excessive (> 4–5 bars) crée des problèmes :
 - **Bruits dans les canalisations** : coups de bélier, sifflements
 - **Usure accélérée** des joints, cartouches et appareils électroménagers
-- **Surconsommation d'eau** (le débit augmente avec la pression)
-- **Risque de fuite** sur les raccords et flexibles
+- **[Surconsommation d'eau](/blog/economiser-eau-maison)** (le débit augmente avec la pression)
+- **[Risque de fuite](/blog/fuite-eau-maison-detection)** sur les raccords et flexibles
 
 ## La solution : le réducteur de pression
 

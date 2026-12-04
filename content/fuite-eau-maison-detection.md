@@ -13,10 +13,10 @@ Une fuite d'eau ne se signale pas toujours par une flaque visible. Voici les ind
 
 - **Facture d'eau anormalement élevée** : une hausse inexpliquée de plus de 20 % est un signal fort
 - **Bruit de ruissellement** sans robinet ouvert
-- **Taches d'humidité** sur les murs, plafonds ou planchers
+- **[Taches d'humidité](/blog/humidite-maison-solutions)** sur les murs, plafonds ou planchers
 - **Odeur de moisissure** persistante dans une pièce
 - **Compteur d'eau qui tourne** toutes vannes fermées
-- **Baisse de pression** soudaine et inexpliquée
+- **[Baisse de pression](/blog/pression-eau-maison)** soudaine et inexpliquée
 
 ## Test rapide : vérifier le compteur d'eau
 
@@ -36,7 +36,7 @@ Si le chiffre a changé, vous avez une fuite. La plupart des compteurs modernes 
 C'est la fuite la plus visible et la plus facile à réparer. Un robinet qui goutte peut gaspiller jusqu'à **35 litres d'eau par jour**.
 
 **Cause** : joint usé ou détérioré.  
-**Solution** : remplacer le joint de la cartouche (coût : 5 à 15 €) ou la cartouche entière.
+**Solution** : [remplacer le joint de la cartouche](/blog/robinetterie-mitigeur-guide) (coût : 5 à 15 €) ou la cartouche entière.
 
 ### Fuite sur le flexible ou raccord de WC
 
@@ -99,4 +99,4 @@ Un excellent investissement, surtout si vous vous absentez régulièrement.
 
 ## Conclusion
 
-Une fuite d'eau non traitée peut causer des dégâts considérables et une facture d'eau astronomique. **Le test du compteur** est le moyen le plus simple pour vérifier une fuite cachée. En cas de doute, faites appel à un professionnel qui dispose d'outils de détection non destructifs. La prévention reste votre meilleure alliée : inspectez régulièrement vos installations et remplacez les flexibles vieillissants avant qu'ils ne lâchent.
+Une fuite d'eau non traitée peut causer des dégâts considérables et une facture d'eau astronomique. **Le test du compteur** est le moyen le plus simple pour vérifier une fuite cachée. En cas de doute, faites appel à un professionnel qui dispose d'outils de détection non destructifs. La prévention reste votre meilleure alliée : [inspectez régulièrement vos installations](/blog/plomberie-maison-guide-essentiel) et remplacez les flexibles vieillissants avant qu'ils ne lâchent.

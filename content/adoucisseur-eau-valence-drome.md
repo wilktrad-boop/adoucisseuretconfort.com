@@ -31,13 +31,13 @@ Avec une eau aussi dure, un adoucisseur n'est pas un luxe mais une nécessité. 
 - **Confort** : peau douce, cheveux brillants, linge souple
 - **Protection** : canalisations et appareils préservés du calcaire
 
-Les [professionnels de l'adoucissement à Valence](https://valence-adoucisseur.fr/) proposent généralement un test de dureté gratuit et un devis adapté à votre consommation.
+Beaucoup d'installateurs de la région proposent un test de dureté gratuit et un devis adapté à votre consommation. Pour situer les montants annoncés, appuyez-vous sur notre [guide des prix d'un adoucisseur](/blog/adoucisseur-eau-prix-comparatif).
 
 Pour comprendre en détail pourquoi un adoucisseur est particulièrement recommandé dans la région valentinoise, vous pouvez consulter cette [analyse complète de la situation à Valence](https://adoucisseur-france.blogspot.com/2026/01/pourquoi-un-adoucisseur-valence.html).
 
 ## Quel adoucisseur choisir à Valence ?
 
-Compte tenu de la dureté élevée de l'eau, un adoucisseur d'une capacité suffisante est recommandé :
+Compte tenu de la dureté élevée de l'eau, [un adoucisseur d'une capacité suffisante](/diagnostic) est recommandé :
 
 - **Couple ou petit foyer** : 15 à 20 litres de résine
 - **Famille de 3-4 personnes** : 20 à 25 litres
@@ -53,7 +53,7 @@ Faire appel à un installateur local présente plusieurs avantages :
 - Intervention rapide pour l'installation et l'entretien
 - Suivi personnalisé
 
-En plus des [spécialistes valentinois](https://valence-adoucisseur.fr/), vous pouvez également consulter un [annuaire national d'installateurs](https://adoucisseur-france.eu/) pour comparer les offres.
+Demandez au moins trois devis pour comparer les offres. Le site [adoucisseur.info](https://adoucisseur.info/) présente les principales marques, et notre page sur la [dureté de l'eau dans la vallée du Rhône](/zone-intervention) donne des repères commune par commune.
 
 ## Le coût d'un adoucisseur à Valence
 
@@ -61,6 +61,6 @@ Les prix sont similaires à la moyenne nationale :
 
 - **Adoucisseur + installation** : 1 000 à 2 500 € tout compris
 - **Entretien annuel** : 100 à 250 €
-- **Sel régénérant** : 60 à 100 € par an
+- **[Sel régénérant](/blog/sel-adoucisseur-choisir)** : 60 à 100 € par an
 
 L'investissement est généralement amorti en 3 à 5 ans grâce aux économies réalisées sur l'énergie, les produits ménagers et la longévité des appareils.

@@ -53,6 +53,8 @@ Le radiateur à inertie **consomme autant d'électricité** qu'un convecteur de 
 
 **Économie réelle estimée** : 15 à 25 % par rapport à un convecteur équivalent bien utilisé.
 
+Pour chauffer toute une maison, comparez aussi avec une [pompe à chaleur air-air](/blog/climatisation-pompe-a-chaleur-guide) ou un [poêle à granulés](/blog/poele-a-granules-guide-chauffage).
+
 ## Quelle puissance choisir ?
 
 La règle de base : **80 à 100 W par m²** pour une isolation moyenne.
@@ -103,4 +105,4 @@ Durée de vie : **15 à 30 ans** selon la qualité.
 
 ## Conclusion
 
-Le radiateur à inertie est **le meilleur choix pour un chauffage électrique** confortable et économique. Il diffuse une chaleur douce, homogène et durable, à la condition d'être bien utilisé avec un programmateur. Pour une maison chauffée entièrement à l'électricité, combinez-le avec une bonne isolation pour des économies maximales.
+Le radiateur à inertie est **le meilleur choix pour un chauffage électrique** confortable et économique. Il diffuse une chaleur douce, homogène et durable, à la condition d'être bien utilisé avec un programmateur. Pour une maison chauffée entièrement à l'électricité, combinez-le avec [une bonne isolation](/blog/isolation-combles-guide) pour des économies maximales.

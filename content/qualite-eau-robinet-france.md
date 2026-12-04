@@ -18,7 +18,7 @@ La France dispose globalement d'une eau du robinet de bonne qualité. Elle est l
 C'est le paramètre qui impacte le plus votre quotidien. Une eau dure (au-dessus de 25°f) entartre les canalisations et les appareils. Les régions les plus touchées sont :
 
 - Le Bassin parisien
-- La vallée du Rhône (Drôme, Isère, Ain)
+- [La vallée du Rhône](/zone-intervention) (Drôme, Isère, Ain)
 - Le Nord et l'Est de la France
 - La Haute-Savoie
 
@@ -38,19 +38,19 @@ Pesticides, résidus médicamenteux, perturbateurs endocriniens : ces substances
 
 - **Le rapport annuel** de votre fournisseur d'eau (joint à la facture)
 - **Le site du ministère de la Santé** : données commune par commune
-- **Une analyse indépendante** : des laboratoires proposent des kits d'analyse à domicile
+- **[Une analyse indépendante](/blog/analyse-eau-robinet)** : des laboratoires proposent des kits d'analyse à domicile
 
 ## Les solutions pour améliorer votre eau
 
 ### Pour le calcaire
 
-L'[adoucisseur d'eau](https://adoucisseur-france.eu/) reste la solution la plus efficace pour toute la maison. Il est particulièrement recommandé dans les départements où l'eau est très dure, comme en [Haute-Savoie](https://adoucisseur-haute-savoie.fr/) ou dans l'[Ain](https://www.adoucisseur-ain.fr/).
+L'[adoucisseur d'eau](/blog/adoucisseur-d-eau-maison-guide-complet) reste la solution la plus efficace pour toute la maison. Il est particulièrement recommandé dans les départements où l'eau est très dure, comme en [Haute-Savoie](https://adoucisseur-haute-savoie.fr/) ou dans l'[Ain](https://www.adoucisseur-ain.fr/).
 
 ### Pour le goût et les impuretés
 
 - **Carafe filtrante** : élimine le chlore et améliore le goût
 - **Filtre sur robinet** : solution pratique et peu coûteuse
-- **Osmoseur** : filtration très poussée pour l'eau de boisson
+- **Osmoseur** : [filtration très poussée](/blog/osmoseur-ou-adoucisseur) pour l'eau de boisson
 
 ### Pour une protection complète
 

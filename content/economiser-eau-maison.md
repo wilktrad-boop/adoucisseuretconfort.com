@@ -73,14 +73,14 @@ Le jardin représente jusqu'à **50 % de la consommation d'eau estivale** pour l
 
 ## 9. Installer un adoucisseur d'eau
 
-L'eau calcaire oblige à utiliser plus de savon, shampoing et produits ménagers, et à chauffer plus longtemps pour dissoudre le calcaire. Un **adoucisseur d'eau** réduit indirectement la consommation de produits et améliore l'efficacité du chauffe-eau, mais son effet direct sur la consommation d'eau reste limité.
+L'eau calcaire oblige à utiliser plus de savon, shampoing et produits ménagers, et à chauffer plus longtemps pour dissoudre le calcaire. Un **[adoucisseur d'eau](/blog/adoucisseur-d-eau-maison-guide-complet)** réduit indirectement la consommation de produits et améliore [l'efficacité du chauffe-eau](/blog/choisir-chauffe-eau-maison), mais son effet direct sur la consommation d'eau reste limité.
 
 En revanche, il prolonge la durée de vie de vos appareils et réduit les opérations de détartrage.
 
 ## 10. Lire son compteur d'eau régulièrement
 
 Prenez l'habitude de **relever votre compteur une fois par mois** et notez la valeur. Cela vous permet de :
-- Détecter une fuite invisible
+- [Détecter une fuite invisible](/blog/fuite-eau-maison-detection)
 - Mesurer vos progrès
 - Identifier les pics de consommation (vacances, passages de nombreuses personnes)
 

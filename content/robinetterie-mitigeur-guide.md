@@ -24,12 +24,12 @@ C'est le robinet le plus traditionnel, avec **deux commandes séparées** : une 
 Le mitigeur dispose d'**une seule manette** qui règle simultanément le débit et la température. C'est aujourd'hui le standard dans la plupart des foyers neufs.
 
 - Réglage facile et rapide
-- Économie d'eau (ajustement instantané)
+- [Économie d'eau](/blog/economiser-eau-maison) (ajustement instantané)
 - Large choix de design
 
 ### Le robinet thermostatique
 
-Le thermostatique mémorise la température choisie. Il s'installe surtout sous forme de **barre de douche ou robinet baignoire thermostatique**. Il maintient la température quelle que soit la variation de pression.
+Le thermostatique mémorise la température choisie. Il s'installe surtout sous forme de **barre de douche ou robinet baignoire thermostatique**. Il maintient la température quelle que soit [la variation de pression](/blog/pression-eau-maison).
 
 - Sécurité anti-brûlure (idéal avec des enfants)
 - Confort et précision
@@ -44,7 +44,7 @@ Privilégiez un **mitigeur monocommande** avec bec haut pivotant pour faciliter 
 Points à vérifier :
 - Hauteur du bec (25 à 50 cm)
 - Pression de l'eau compatible
-- Norme anti-calcaire si votre eau est dure
+- Norme anti-calcaire [si votre eau est dure](/blog/durete-eau-comment-mesurer)
 
 ### Pour le lavabo
 
@@ -114,7 +114,7 @@ Pour prolonger la durée de vie de vos robinets :
 - **Détartrez régulièrement** le aérateur (embout du bec) avec du vinaigre blanc
 - **Remplacez la cartouche** dès que le mitigeur est dur à manœuvrer ou coule (coût : 10 à 30 €)
 - **Ne serrez pas trop** les flexibles lors du montage (risque de fissure)
-- Si votre eau est très calcaire, envisagez un **adoucisseur** : il protège toute votre robinetterie
+- Si votre eau est très calcaire, [envisagez un **adoucisseur**](/blog/adoucisseur-d-eau-maison-guide-complet) : il protège toute votre robinetterie
 
 ## Conclusion
 

@@ -20,7 +20,7 @@ La **condensation** se produit quand l'air humide chargé en vapeur d'eau entre 
 - Vitres et fenêtres couvertes de gouttelettes le matin
 - Odeur de moisi
 
-**Cause principale :** manque de ventilation, isolation insuffisante des ponts thermiques, surchauffe suivie de refroidissement.
+**Cause principale :** manque de ventilation, [isolation insuffisante](/blog/isolation-combles-guide) des ponts thermiques, surchauffe suivie de refroidissement.
 
 ### 2. Les remontées capillaires
 
@@ -40,6 +40,8 @@ Les **infiltrations d'eau** viennent de l'extérieur : pluie qui pénètre par l
 - Taches qui apparaissent ou s'aggravent après la pluie
 - Localisation près des fenêtres, de la toiture ou d'une façade exposée
 - Dégradation des joints, infiltration au niveau des gouttières
+
+Si les taches apparaissent sans lien avec la météo, pensez aussi à [détecter une fuite d'eau cachée](/blog/fuite-eau-maison-detection) sur une canalisation encastrée.
 
 ### 4. L'humidité de construction
 
@@ -66,7 +68,7 @@ Une humidité non traitée entraîne :
 
 C'est la cause la plus fréquente et souvent la plus simple à traiter :
 
-1. **Améliorer la ventilation** : installer ou rénover la VMC, ouvrir les fenêtres 10 minutes par jour
+1. **Améliorer la ventilation** : [installer ou rénover la VMC](/blog/vmc-ventilation-maison), ouvrir les fenêtres 10 minutes par jour
 2. **Chauffer régulièrement** : éviter les grandes variations de température
 3. **Réduire les sources d'humidité** : couvrir les casseroles, ventiler lors de la douche
 4. **Traiter les ponts thermiques** : isolation intérieure localisée aux angles froids
@@ -115,4 +117,4 @@ Un **diagnostiqueur immobilier** ou une entreprise spécialisée en traitement d
 
 ## Conclusion
 
-Traiter l'humidité commence toujours par **identifier la cause exacte** du problème. Condensation, remontées capillaires et infiltrations n'ont pas les mêmes solutions. La ventilation est la première action à mettre en place pour la condensation — de loin la plus fréquente. Pour les cas plus complexes (capillarité, infiltrations), n'hésitez pas à faire appel à un professionnel avant d'engager des travaux.
+Traiter l'humidité commence toujours par **identifier la cause exacte** du problème. Condensation, remontées capillaires et infiltrations n'ont pas les mêmes solutions. La ventilation est la première action à mettre en place pour la condensation — de loin la plus fréquente. Pour les cas plus complexes (capillarité, infiltrations), n'hésitez pas à faire appel à un professionnel avant d'[engager des travaux](/blog/renovation-maison-par-ou-commencer).

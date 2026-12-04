@@ -2,6 +2,7 @@
 title: "VMC : tout comprendre sur la ventilation de votre maison"
 description: "VMC simple flux, double flux, hygroréglable : comment fonctionne la ventilation d'une maison, pourquoi elle est indispensable et comment l'entretenir."
 date: "2026-03-25"
+updated: "2026-12-04"
 category: "maison"
 keywords: ["VMC", "ventilation maison", "VMC double flux", "VMC simple flux hygroréglable"]
 image: "/images/articles/vmc-ventilation-maison.webp"
@@ -9,9 +10,9 @@ image: "/images/articles/vmc-ventilation-maison.webp"
 
 ## Pourquoi la ventilation d'une maison est indispensable
 
-Une maison bien isolée est aussi bien étanche. Si cette étanchéité réduit les déperditions de chaleur, elle piège aussi l'humidité, le CO2 et les polluants produits par les occupants et les matériaux. Sans **renouvellement de l'air**, les conséquences sont :
+[Une maison bien isolée](/blog/isolation-combles-guide) est aussi bien étanche. Si cette étanchéité réduit les déperditions de chaleur, elle piège aussi l'humidité, le CO2 et les polluants produits par les occupants et les matériaux. Sans **renouvellement de l'air**, les conséquences sont :
 
-- **Humidité excessive** : condensation, moisissures, dégradation des structures
+- **[Humidité excessive](/blog/humidite-maison-solutions)** : condensation, moisissures, dégradation des structures
 - **Qualité de l'air dégradée** : COV, CO2, poussières, allergènes
 - **Risque sanitaire** : pathologies respiratoires, fatigue
 - **Dégradation du bâti** : pourrissement des boiseries, décollement des revêtements
@@ -99,8 +100,8 @@ La durée de vie d'une VMC est de **10 à 20 ans** selon l'entretien. Signes de 
 | Simple flux hygro B | 250–500 € | 800–1 500 € |
 | Double flux | 1 500–4 000 € | 3 000–8 000 € |
 
-Des aides (MaPrimeRénov', CEE) peuvent financer une partie de l'installation, notamment pour la double flux.
+Depuis le 1er septembre 2026, MaPrimeRénov' par geste ne finance plus la ventilation. Une VMC double flux peut encore bénéficier des primes CEE, ou entrer dans une rénovation d'ampleur aidée par MaPrimeRénov' si elle accompagne des travaux d'isolation.
 
 ## Conclusion
 
-La VMC est un équipement discret mais essentiel à la santé de votre maison et de ses occupants. Pour une rénovation, optez au minimum pour une **VMC simple flux hygro B** : son surcoût est rapidement rentabilisé par les économies d'énergie. Si vous construisez ou rénovez lourdement, la **double flux** est l'investissement le plus pertinent pour le confort et la performance énergétique.
+La VMC est un équipement discret mais essentiel à la santé de votre maison et de ses occupants. Pour une rénovation, optez au minimum pour une **VMC simple flux hygro B** : son surcoût est rapidement rentabilisé par les économies d'énergie. Si vous construisez ou [rénovez lourdement](/blog/renovation-maison-par-ou-commencer), la **double flux** est l'investissement le plus pertinent pour le confort et la performance énergétique.

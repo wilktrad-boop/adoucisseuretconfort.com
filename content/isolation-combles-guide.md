@@ -1,7 +1,8 @@
 ---
-title: "Isolation des combles : techniques, coûts et aides financières"
-description: "Isoler ses combles est la rénovation la plus rentable pour économiser sur le chauffage. Soufflage, rouleau, ouate : comparatif des techniques et des aides en 2026."
+title: "Isolation des combles : techniques, prix et aides 2026"
+description: "Isolation des combles : soufflage, rouleaux ou ouate, prix au m² et aides 2026 (CEE, éco-PTZ, TVA à 5,5 %, MaPrimeRénov' rénovation d'ampleur)."
 date: "2026-03-28"
+updated: "2026-12-04"
 category: "chauffage"
 keywords: ["isolation combles", "isoler combles perdus", "isolation thermique combles", "soufflage combles prix"]
 image: "/images/articles/isolation-combles-guide.webp"
@@ -13,7 +14,7 @@ Les combles sont responsables de **25 à 30 % des déperditions thermiques** d'u
 
 - Le rapport coût/économie est imbattable
 - Les travaux sont rapides (1 journée en général)
-- Les aides financières sont généreuses
+- Les primes CEE, l'éco-PTZ et la TVA à 5,5 % réduisent la facture
 - C'est souvent possible sans vider les combles (pour les combles perdus)
 
 ## Combles perdus vs combles aménagés
@@ -39,7 +40,7 @@ Un professionnel projette de la **laine minérale en vrac** à l'aide d'une souf
 **Avantages :**
 - Couvre parfaitement tous les recoins et obstacles
 - Rapidité d'exécution (demi-journée)
-- Éligible à toutes les aides
+- Éligible aux primes CEE et à la TVA à 5,5 % (avec R ≥ 7 m².K/W)
 
 **Épaisseur recommandée** : 30 à 35 cm pour atteindre R = 7 m².K/W.
 
@@ -66,28 +67,48 @@ La pose en rouleaux peut se faire soi-même pour les combles accessibles. On dé
 
 ## Les aides financières en 2026
 
-### MaPrimeRénov'
+Les règles ont changé le 1er septembre 2026. Voici ce qui s'applique aux dossiers déposés depuis cette date (source : guide des aides financières de l'Anah, édition septembre 2026).
 
-La principale aide de l'État pour les travaux d'isolation. Son montant dépend des revenus et peut couvrir jusqu'à **75 % du coût des travaux** pour les ménages modestes.
+| Aide | Isolation des combles seule | Conditions principales |
+|------|-----------------------------|------------------------|
+| MaPrimeRénov' par geste | Non | Recentrée sur les pompes à chaleur depuis le 1er septembre 2026 |
+| MaPrimeRénov' rénovation d'ampleur | Seulement dans un projet global | Logement classé E, F ou G, gain d'au moins 2 classes, au moins 2 gestes d'isolation |
+| Primes CEE | Oui | Entreprise RGE, R ≥ 7 m².K/W en combles perdus, offre acceptée avant la signature du devis |
+| Éco-PTZ | Oui | Jusqu'à 15 000 € pour une action seule, sans condition de revenus |
+| TVA à 5,5 % | Oui | Logement achevé depuis plus de 2 ans, travaux réalisés par un professionnel |
 
-Pour les combles, l'aide MaPrimeRénov' atteint en moyenne :
-- Ménages très modestes : 25 €/m²
-- Ménages modestes : 20 €/m²
-- Ménages intermédiaires : 15 €/m²
+### MaPrimeRénov' : plus de forfait pour isoler les combles seuls
 
-### CEE (Certificats d'Économies d'Énergie)
+Depuis le 1er septembre 2026, les forfaits MaPrimeRénov' « par geste » sont recentrés sur les pompes à chaleur : les forfaits pour l'isolation (combles perdus, rampants, plafonds de combles), la ventilation et les autres chauffages ne sont plus disponibles, sauf raccordement à un réseau de chaleur. Les anciens montants de 15 à 25 €/m² encore cités sur de nombreux sites ne s'appliquent plus aux nouvelles demandes.
 
-Les fournisseurs d'énergie financent une partie des travaux via les CEE. Ces aides sont cumulables avec MaPrimeRénov' et peuvent prendre la forme de :
-- Remise directe sur la facture de travaux
-- Chèque ou virement
+L'isolation des combles reste finançable par **MaPrimeRénov' rénovation d'ampleur**, mais uniquement dans un projet global :
+
+- logement de plus de 15 ans, résidence principale, classé **E, F ou G** avant travaux ;
+- gain d'au moins **2 classes** énergétiques et au moins **deux gestes d'isolation** (toiture, murs, sols ou menuiseries) ;
+- accompagnement obligatoire par un Accompagnateur Rénov' ;
+- en maison individuelle, pas de chauffage ni d'eau chaude au gaz ou au fioul après travaux.
+
+L'aide couvre 80 %, 60 %, 45 % ou 10 % du montant HT des travaux selon les revenus (très modestes, modestes, intermédiaires, supérieurs), dans la limite de 30 000 € HT de dépenses pour un gain de 2 classes et 40 000 € HT pour 3 classes ou plus. Elle n'est pas cumulable avec les primes CEE.
+
+### CEE : la prime qui reste pour l'isolation seule
+
+Les fournisseurs d'énergie (et les sociétés qui travaillent pour eux) financent l'isolation des combles via les **certificats d'économies d'énergie**, au titre de la fiche standardisée BAR-EN-101. Conditions principales :
+
+- résistance thermique d'au moins **7 m².K/W en combles perdus** et **6 m².K/W en rampants** ;
+- travaux réalisés par une entreprise **RGE**, après une visite technique du logement ;
+- l'offre de prime doit être acceptée **avant la signature du devis** (au plus tard 14 jours après).
+
+Le montant varie selon le fournisseur, la surface, la zone climatique et vos revenus : il est bonifié pour les ménages modestes et très modestes. Comparez plusieurs offres. Il n'existe pas en 2026 de « Coup de pouce » dédié à l'isolation des combles : les Coups de pouce en vigueur visent le remplacement d'un chauffage fossile et les rénovations d'ampleur.
 
 ### TVA à 5,5 %
 
-Les travaux d'isolation bénéficient d'une **TVA réduite à 5,5 %** (contre 20 % normalement) pour les logements de plus de 2 ans.
+La pose d'isolant par un professionnel bénéficie d'une **TVA à 5,5 %** au lieu de 10 % (taux réduit habituel des travaux dans le logement), si le logement est achevé depuis plus de 2 ans et que l'isolant respecte les performances minimales fixées par arrêté. Le taux est appliqué directement sur la facture ; il vaut pour les propriétaires comme pour les locataires, en résidence principale ou secondaire.
 
 ### Éco-PTZ
 
-Un prêt à taux zéro (jusqu'à 50 000 €) peut financer vos travaux de rénovation énergétique, remboursable sur 20 ans sans intérêts.
+L'[éco-prêt à taux zéro](https://www.service-public.gouv.fr/particuliers/vosdroits/F19905) finance sans intérêts et sans condition de revenus jusqu'à **15 000 €** pour une action seule comme l'isolation de la toiture, 25 000 € pour deux actions et 30 000 € pour trois actions ou plus, remboursables sur 15 ans au maximum. Le plafond de 50 000 € sur 20 ans est réservé aux rénovations globales. Le logement doit être une résidence principale achevée depuis plus de 2 ans.
+
+Pour vérifier votre situation, prenez rendez-vous avec un conseiller France Rénov' (gratuit) via [france-renov.gouv.fr](https://france-renov.gouv.fr/).
 
 ## Quel budget prévoir ?
 
@@ -101,7 +122,7 @@ Les prix varient selon la technique et la surface :
 | DIY (achat matériaux seuls) | 5 à 15 €/m² |
 
 Pour 100 m² de combles : comptez **2 000 à 3 500 €** avant aides.  
-**Après aides** pour un ménage modeste : parfois moins de 500 € restant à charge.
+**Après aides** : la prime CEE et la TVA à 5,5 % réduisent la facture, dans des proportions qui dépendent des offres CEE et de vos revenus. Faites chiffrer le reste à charge sur chaque devis.
 
 ## Combien d'économies espérer ?
 
@@ -112,8 +133,8 @@ Pour une maison de 100 m² mal isolée chauffée au gaz :
 
 ## Choisir un professionnel certifié RGE
 
-Pour bénéficier des aides (MaPrimeRénov', CEE), l'entreprise doit être certifiée **RGE (Reconnu Garant de l'Environnement)**. Vérifiez la certification sur le site **france-renov.gouv.fr** ou demandez directement à l'artisan.
+Pour bénéficier des aides (primes CEE, éco-PTZ, MaPrimeRénov' en rénovation d'ampleur), l'entreprise doit être certifiée **RGE (Reconnu Garant de l'Environnement)**. Vérifiez la certification sur le site **france-renov.gouv.fr** ou demandez directement à l'artisan.
 
 ## Conclusion
 
-Isoler ses combles est l'investissement le plus rentable en rénovation énergétique. Entre les aides actuelles et les économies réalisées, le reste à charge est souvent très faible pour les ménages modestes. Faites réaliser 2 à 3 devis par des entreprises RGE et comparez avant de vous décider.
+Isoler ses combles est l'investissement le plus rentable en rénovation énergétique. Depuis septembre 2026, l'isolation des combles seule ne passe plus par MaPrimeRénov' : les primes CEE, la TVA à 5,5 % et l'éco-PTZ restent les leviers principaux. Faites réaliser 2 à 3 devis par des entreprises RGE et comparez avant de vous décider.

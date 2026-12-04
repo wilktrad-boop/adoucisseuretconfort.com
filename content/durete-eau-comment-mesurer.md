@@ -27,8 +27,8 @@ En France, la dureté moyenne est d'environ 27°f, mais elle varie énormément 
 
 Connaître la dureté de votre eau permet de :
 
-- **Décider si un adoucisseur est nécessaire** (recommandé au-delà de 25–30°f)
-- **Régler correctement votre adoucisseur** selon la dureté locale
+- **Décider [si un adoucisseur est nécessaire](/diagnostic)** (recommandé au-delà de 25–30°f)
+- **[Régler correctement votre adoucisseur](/blog/entretenir-son-adoucisseur-d-eau)** selon la dureté locale
 - **Comprendre les problèmes** : dépôts blancs, taches, détartrage fréquent
 - **Optimiser la consommation de sel** et les cycles de régénération
 
@@ -80,7 +80,7 @@ Les kits d'analyse d'eau vendus en magasin de jardinage ou de pisciculture perme
 
 ## Méthode 4 : Le rapport annuel de qualité de l'eau
 
-Votre commune est tenue de publier chaque année un **bilan de qualité de l'eau du robinet**, incluant la dureté. Vous pouvez le consulter :
+Votre commune est tenue de publier chaque année un **bilan de [qualité de l'eau du robinet](/blog/qualite-eau-robinet-france)**, incluant la dureté. Vous pouvez le consulter :
 
 - Sur le site de votre mairie
 - Sur le portail **eau.gouv.fr** ou **qualite-eau.fr**
@@ -94,7 +94,7 @@ Votre commune est tenue de publier chaque année un **bilan de qualité de l'eau
 | Résultat | Action recommandée |
 |----------|-------------------|
 | < 15°f | Eau douce, aucun traitement nécessaire |
-| 15–25°f | Eau légèrement calcaire, utilisation d'un anticalcaire possible |
+| 15–25°f | Eau légèrement calcaire, [utilisation d'un anticalcaire](/blog/adoucisseur-eau-sans-sel) possible |
 | 25–35°f | Eau dure, un adoucisseur est fortement conseillé |
 | > 35°f | Eau très dure, adoucisseur indispensable pour protéger vos installations |
 

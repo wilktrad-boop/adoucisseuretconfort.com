@@ -17,11 +17,11 @@ La plomberie est l'un des éléments les plus importants de votre maison, et pou
 
 L'eau arrive du réseau public par un compteur, puis un robinet d'arrêt général. C'est le premier élément à connaître : en cas de fuite, fermer ce robinet coupe toute l'eau de la maison.
 
-C'est aussi à cet endroit que se place un adoucisseur d'eau, juste après le compteur et le robinet d'arrêt, pour traiter toute l'eau qui entre dans la maison.
+C'est aussi à cet endroit que se place [un adoucisseur d'eau](/blog/adoucisseur-d-eau-maison-guide-complet), juste après le compteur et le robinet d'arrêt, pour traiter toute l'eau qui entre dans la maison.
 
 ### La distribution
 
-L'eau froide est distribuée directement aux différents points d'utilisation. L'eau chaude passe d'abord par le chauffe-eau (ballon ou chaudière) avant d'être distribuée.
+L'eau froide est distribuée directement aux différents points d'utilisation. L'eau chaude passe d'abord par [le chauffe-eau](/blog/choisir-chauffe-eau-maison) (ballon ou chaudière) avant d'être distribuée.
 
 ### L'évacuation
 
@@ -48,7 +48,7 @@ La solution préventive la plus efficace est l'installation d'un adoucisseur d'e
 
 ### La pression trop faible
 
-Plusieurs causes possibles : fuite sur le réseau, réducteur de pression mal réglé, canalisations entartrées. Un diagnostic par un professionnel est souvent nécessaire.
+Plusieurs causes possibles : fuite sur le réseau, [réducteur de pression mal réglé](/blog/pression-eau-maison), canalisations entartrées. Un diagnostic par un professionnel est souvent nécessaire.
 
 ## Les gestes d'entretien essentiels
 
@@ -67,4 +67,4 @@ Certaines interventions nécessitent un plombier qualifié :
 - Travaux sur le réseau d'évacuation
 - Mise en conformité de l'installation
 
-Pour protéger votre installation sur le long terme, pensez à faire analyser votre eau. Dans les régions où l'eau est dure, comme [autour d'Annemasse et en Haute-Savoie](https://adoucisseur-france.blogspot.com/2026/01/deau-annemasse-protegez-votre-maison-du.html), un traitement préventif peut vous faire économiser des milliers d'euros en réparations.
+Pour protéger votre installation sur le long terme, pensez à [faire analyser votre eau](/blog/analyse-eau-robinet). Dans les régions où l'eau est dure, comme [autour d'Annemasse et en Haute-Savoie](https://adoucisseur-france.blogspot.com/2026/01/deau-annemasse-protegez-votre-maison-du.html), un traitement préventif peut vous faire économiser des milliers d'euros en réparations.

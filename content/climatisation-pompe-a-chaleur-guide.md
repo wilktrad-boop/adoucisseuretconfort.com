@@ -2,6 +2,7 @@
 title: "Climatisation et pompe à chaleur : guide pour rafraîchir et chauffer sa maison"
 description: "Pompe à chaleur air-air, air-eau, climatisation réversible : découvrez les solutions pour un confort thermique optimal toute l'année."
 date: "2026-01-30"
+updated: "2026-12-04"
 category: "chauffage"
 keywords: ["pompe à chaleur", "climatisation maison", "PAC air-air", "chauffage climatisation"]
 image: "/images/articles/climatisation-pompe-a-chaleur-guide.webp"
@@ -29,7 +30,7 @@ C'est le système le plus simple et le moins cher. Il capte les calories de l'ai
 
 ### PAC air-eau
 
-Elle chauffe un circuit d'eau qui alimente des radiateurs ou un plancher chauffant. Plus polyvalente, elle peut aussi produire l'eau chaude sanitaire.
+Elle chauffe un circuit d'eau qui alimente des radiateurs ou un plancher chauffant. Plus polyvalente, elle peut aussi [produire l'eau chaude sanitaire](/blog/choisir-chauffe-eau-maison).
 
 - **Prix** : 8 000 à 15 000 € installée
 - **Avantages** : compatible avec un chauffage central existant, produit l'eau chaude
@@ -51,16 +52,16 @@ Pour les PAC air-eau et géothermiques, la qualité de l'eau du circuit est cruc
 - Une perte de rendement de 10 à 20 %
 - Une usure prématurée de la pompe
 
-C'est pourquoi il est recommandé de traiter l'eau du circuit, surtout dans les régions où l'eau est dure. Un [adoucisseur d'eau](https://adoucisseur-france.eu/) en amont du circuit protège l'ensemble de l'installation.
+C'est pourquoi il est recommandé de traiter l'eau du circuit, surtout dans [les régions où l'eau est dure](/zone-intervention). Un [adoucisseur d'eau](/blog/eau-calcaire-solutions-traitement) en amont du circuit protège l'ensemble de l'installation.
 
 ## Les aides financières
 
-- **MaPrimeRénov** : jusqu'à 5 000 € pour une PAC air-eau
+- **MaPrimeRénov' par geste** : 5 000 €, 4 000 € ou 3 000 € pour une PAC air-eau selon vos revenus (rien pour les revenus supérieurs). Depuis le 1er septembre 2026, les pompes à chaleur sont presque les seuls équipements encore financés par geste
 - **CEE** : primes énergie complémentaires
 - **Éco-PTZ** : financement à taux zéro
-- **TVA à 5,5 %** : sur l'équipement et la main d'œuvre
+- **TVA à 5,5 %** : sur l'équipement et la main d'œuvre, y compris pour la PAC air-air depuis septembre 2026
 
-Attention : la PAC air-air n'est pas éligible à MaPrimeRénov (uniquement aux CEE).
+Attention : la PAC air-air n'est éligible ni à MaPrimeRénov' ni à l'éco-PTZ ; seules les primes CEE peuvent l'aider (COP saisonnier d'au moins 3,9). Source : [guide des aides financières de l'Anah, édition septembre 2026](https://www.anah.gouv.fr/document/guide-des-aides-financieres-0226).
 
 ## Comment choisir ?
 

@@ -37,7 +37,7 @@ Certaines régions sont particulièrement touchées. Dans le département de l'I
 
 ### L'adoucisseur d'eau
 
-C'est la solution la plus efficace pour traiter l'ensemble de l'eau de la maison. Il élimine le calcaire avant qu'il ne circule dans vos canalisations. Un [guide complet pour choisir son adoucisseur](https://www.travauxpro360.com/comment-choisir-le-bon-adoucisseur-deau-pour-votre-maison-a-valence/) vous aidera à faire le bon choix.
+C'est la solution la plus efficace pour traiter l'ensemble de l'eau de la maison. Il élimine le calcaire avant qu'il ne circule dans vos canalisations. Notre [guide complet de l'adoucisseur d'eau](/blog/adoucisseur-d-eau-maison-guide-complet) détaille le dimensionnement et l'installation.
 
 ### Le filtre anti-calcaire
 
@@ -55,4 +55,4 @@ Principalement utilisé pour l'eau de boisson, il filtre l'eau à travers une me
 
 Pour une protection complète de votre maison, l'adoucisseur reste la référence. Si votre budget est limité, commencez par un filtre anti-calcaire sur la douche (le calcaire y est le plus gênant pour la peau).
 
-Dans les régions où l'eau est très dure, comme autour de Valence, les professionnels locaux comme les [installateurs d'adoucisseurs à Valence](https://valence-adoucisseur.fr/) peuvent réaliser un diagnostic gratuit de votre eau et vous recommander la solution adaptée.
+Dans les régions où l'eau est très dure, comme [autour de Valence et dans la vallée du Rhône](/zone-intervention), commencez par connaître la dureté exacte de votre eau : notre [diagnostic en ligne](/diagnostic) donne une première estimation et le type d'appareil adapté.
