@@ -9,48 +9,49 @@ export interface Article {
   title: string;
   description: string;
   date: string;
+  /** Date de dernière mise à jour (frontmatter `updated`), sinon date de publication. */
+  updated: string;
   category: string;
   image?: string;
   keywords: string[];
   content: string;
 }
 
-export function getAllArticles(): Article[] {
-  const files = fs.readdirSync(contentDirectory).filter((f) => f.endsWith(".md"));
-  const articles = files.map((file) => {
-    const slug = file.replace(/\.md$/, "");
-    const filePath = path.join(contentDirectory, file);
-    const fileContent = fs.readFileSync(filePath, "utf-8");
-    const { data, content } = matter(fileContent);
-    return {
-      slug,
-      title: data.title || "",
-      description: data.description || "",
-      date: data.date || "",
-      category: data.category || "",
-      image: data.image || undefined,
-      keywords: data.keywords || [],
-      content,
-    };
-  });
-  return articles.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
+/** Image déclarée dans le frontmatter, seulement si le fichier existe dans public/. */
+function existingImage(image: unknown): string | undefined {
+  if (typeof image !== "string" || !image.startsWith("/")) return undefined;
+  return fs.existsSync(path.join(process.cwd(), "public", image)) ? image : undefined;
 }
 
-export function getArticleBySlug(slug: string): Article | undefined {
-  const filePath = path.join(contentDirectory, `${slug}.md`);
-  if (!fs.existsSync(filePath)) return undefined;
-  const fileContent = fs.readFileSync(filePath, "utf-8");
+function readArticle(slug: string): Article {
+  const fileContent = fs.readFileSync(path.join(contentDirectory, `${slug}.md`), "utf-8");
   const { data, content } = matter(fileContent);
+  const date = data.date || "";
   return {
     slug,
     title: data.title || "",
     description: data.description || "",
-    date: data.date || "",
+    date,
+    updated: data.updated || date,
     category: data.category || "",
-    image: data.image || undefined,
+    image: existingImage(data.image),
     keywords: data.keywords || [],
     content,
   };
+}
+
+export function getAllArticles(): Article[] {
+  return fs
+    .readdirSync(contentDirectory)
+    .filter((f) => f.endsWith(".md"))
+    .map((f) => readArticle(f.replace(/\.md$/, "")))
+    .sort((a, b) => new Date(b.updated).getTime() - new Date(a.updated).getTime());
+}
+
+export function getArticleBySlug(slug: string): Article | undefined {
+  if (!/^[a-z0-9-]+$/.test(slug)) return undefined;
+  if (!fs.existsSync(path.join(contentDirectory, `${slug}.md`))) return undefined;
+  return readArticle(slug);
 }
 
 export function getArticlesByCategory(category: string): Article[] {
@@ -58,6 +59,21 @@ export function getArticlesByCategory(category: string): Article[] {
 }
 
 export function getAllCategories(): string[] {
-  const articles = getAllArticles();
-  return [...new Set(articles.map((a) => a.category))];
+  return [...new Set(getAllArticles().map((a) => a.category))];
+}
+
+/**
+ * Articles liés : d'abord ceux que l'article cite dans son texte, puis ceux de la même
+ * catégorie qui partagent le plus de mots-clés.
+ */
+export function getRelatedArticles(article: Article, limit = 3): Article[] {
+  const others = getAllArticles().filter((a) => a.slug !== article.slug);
+  const words = new Set(article.keywords.flatMap((k) => k.toLowerCase().split(/\s+/)));
+  const score = (a: Article) => {
+    let s = a.category === article.category ? 2 : 0;
+    for (const k of a.keywords) for (const w of k.toLowerCase().split(/\s+/)) if (w.length > 3 && words.has(w)) s++;
+    if (article.content.includes(`/blog/${a.slug}`)) s -= 5; // déjà lié dans le texte : on varie
+    return s;
+  };
+  return others.sort((a, b) => score(b) - score(a)).slice(0, limit);
 }

@@ -1,34 +1,65 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "A propos",
+  title: "À propos",
   description:
-    "Découvrez Adoucisseur et Confort, votre ressource de confiance pour le traitement de l'eau et le confort de votre habitat.",
+    "Adoucisseur et Confort est un guide indépendant sur le traitement de l'eau et le confort de la maison : qui écrit, comment les articles sont vérifiés et mis à jour.",
+  alternates: { canonical: "/a-propos" },
 };
 
 export default function AProposPage() {
   return (
     <div className="max-w-3xl mx-auto px-4 py-10">
-      <h1 className="text-3xl font-bold text-gray-900 mb-6">A propos</h1>
+      <h1 className="text-3xl font-bold text-gray-900 mb-6">À propos</h1>
       <div className="prose max-w-none">
         <p>
-          Bienvenue sur <strong>Adoucisseur et Confort</strong>, votre guide de
-          r&eacute;f&eacute;rence pour tout ce qui concerne le traitement de l&apos;eau et
-          le confort de votre maison.
+          <strong>Adoucisseur et Confort</strong> est un guide indépendant sur le traitement de
+          l&apos;eau et le confort de la maison : adoucisseurs, calcaire, qualité de l&apos;eau du
+          robinet, plomberie, chauffage et rénovation.
         </p>
+
+        <h2>Ce que nous faisons, et ce que nous ne faisons pas</h2>
         <p>
-          Notre mission est de vous fournir des informations claires et
-          pratiques sur les adoucisseurs d&apos;eau, la plomberie, le chauffage et
-          l&apos;am&eacute;nagement de votre habitat. Que vous souhaitiez lutter contre
-          le calcaire, am&eacute;liorer la qualit&eacute; de votre eau ou optimiser le
-          confort thermique de votre logement, nos articles vous guident pas
-          &agrave; pas.
+          Nous expliquons comment fonctionnent les équipements, combien ils coûtent et comment les
+          entretenir, pour que vous puissiez comparer des devis en connaissance de cause. Nous ne
+          vendons pas d&apos;appareil et nous n&apos;installons rien : pour des travaux, adressez-vous
+          à des professionnels de votre secteur et demandez plusieurs devis.
         </p>
+
+        <h2>Comment les articles sont préparés</h2>
+        <ul>
+          <li>
+            Les prix sont donnés en fourchettes constatées, avec la date de mise à jour affichée en
+            tête de chaque article.
+          </li>
+          <li>
+            La réglementation (normes d&apos;installation, qualité de l&apos;eau potable) et les aides
+            sont vérifiées sur les sources officielles : ministère de la Santé, ARS,
+            service-public.fr, France Rénov&apos;.
+          </li>
+          <li>Les articles les plus consultés sont relus et actualisés régulièrement.</li>
+        </ul>
+
+        <h2>Par où commencer</h2>
+        <ul>
+          <li>
+            <Link href="/diagnostic">Le diagnostic</Link> : quel adoucisseur selon la dureté de
+            l&apos;eau de votre commune et la taille de votre foyer.
+          </li>
+          <li>
+            <Link href="/blog/adoucisseur-d-eau-maison-guide-complet">
+              Le guide complet de l&apos;adoucisseur d&apos;eau
+            </Link>
+            .
+          </li>
+          <li>
+            <Link href="/faq">La FAQ</Link> : les questions les plus fréquentes.
+          </li>
+        </ul>
+
         <p>
-          Nous croyons qu&apos;un habitat sain passe par une eau de qualit&eacute; et
-          des &eacute;quipements bien entretenus. C&apos;est pourquoi nous partageons
-          r&eacute;guli&egrave;rement des conseils d&apos;experts, des comparatifs et des
-          retours d&apos;exp&eacute;rience pour vous aider &agrave; faire les meilleurs choix.
+          Une erreur, une question ? <Link href="/contact">Écrivez-nous</Link>.
         </p>
       </div>
     </div>

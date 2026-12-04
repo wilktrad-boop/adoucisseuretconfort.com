@@ -70,6 +70,81 @@ const imageConfigs: ImageConfig[] = [
     prompt:
       "A modern thermodynamic water heater installed in a clean utility room, energy efficient design, professional product photography, white and blue clean atmosphere",
   },
+  {
+    slug: "adoucisseur-eau-sans-sel",
+    prompt:
+      "A compact electronic anti-limescale device clamped on a copper water pipe in a clean French utility room, soft natural light, professional product photography, blue and white tones",
+  },
+  {
+    slug: "durete-eau-comment-mesurer",
+    prompt:
+      "Hands dipping a water hardness test strip into a glass of tap water, color scale card on a kitchen counter, bright clean light, professional close-up photography",
+  },
+  {
+    slug: "economiser-eau-maison",
+    prompt:
+      "A modern water-saving shower head with gentle water flow in a bright contemporary French bathroom, clean minimalist style, professional interior photography",
+  },
+  {
+    slug: "fuite-eau-maison-detection",
+    prompt:
+      "Close-up of a small water drip from a pipe joint under a sink with a bucket below, homeowner flashlight beam, realistic home maintenance photography",
+  },
+  {
+    slug: "humidite-maison-solutions",
+    prompt:
+      "Condensation droplets on the inside of a window in a cozy French living room on a cold morning, dehumidifier nearby, soft light, realistic interior photography",
+  },
+  {
+    slug: "isolation-combles-guide",
+    prompt:
+      "Thick mineral wool insulation laid between wooden joists in a French house attic, worker knee pads and tools, natural light from a roof window, professional construction photography",
+  },
+  {
+    slug: "pression-eau-maison",
+    prompt:
+      "A brass water pressure gauge and pressure reducing valve installed on a household water inlet pipe, clean installation, professional plumbing photography",
+  },
+  {
+    slug: "radiateur-electrique-inertie",
+    prompt:
+      "A modern white electric inertia radiator mounted on a wall in a bright Scandinavian-style living room, warm cozy atmosphere, professional interior photography",
+  },
+  {
+    slug: "robinetterie-mitigeur-guide",
+    prompt:
+      "A modern chrome single-lever kitchen mixer tap with clear water flowing, stone countertop, bright natural light, professional product photography",
+  },
+  {
+    slug: "sel-adoucisseur-choisir",
+    prompt:
+      "White salt pellets being poured from a bag into a water softener brine tank, clean utility room, soft lighting, professional lifestyle photography",
+  },
+  {
+    slug: "vmc-ventilation-maison",
+    prompt:
+      "A white ceiling ventilation extract grille in a modern French bathroom with fresh airy atmosphere, clean minimalist design, professional interior photography",
+  },
+  {
+    slug: "osmoseur-ou-adoucisseur",
+    prompt:
+      "A compact reverse osmosis water filter system installed under a kitchen sink next to a dedicated drinking water faucet, clean modern kitchen, professional photography",
+  },
+  {
+    slug: "eau-adoucie-potable",
+    prompt:
+      "A glass of fresh water being filled from a kitchen tap in a bright modern French kitchen, droplets, clean natural light, professional still life photography",
+  },
+  {
+    slug: "analyse-eau-robinet",
+    prompt:
+      "Laboratory water sample bottles and a water analysis kit on a white table with a tap water glass, clean scientific atmosphere, professional photography",
+  },
+  {
+    slug: "adoucisseur-eau-avantages-inconvenients",
+    prompt:
+      "A modern water softener next to a washing machine in a tidy laundry room, sparkling clean glassware on a shelf, bright natural light, professional interior photography",
+  },
 ];
 
 async function downloadFile(url: string, destPath: string): Promise<void> {
@@ -83,7 +158,7 @@ function sleep(ms: number) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
-async function generateImageWithRetry(config: ImageConfig, maxRetries = 3) {
+async function generateImageWithRetry(config: ImageConfig, maxRetries = 3): Promise<boolean> {
   const outputDir = path.join(process.cwd(), "public", "images", "articles");
   fs.mkdirSync(outputDir, { recursive: true });
 
@@ -91,7 +166,7 @@ async function generateImageWithRetry(config: ImageConfig, maxRetries = 3) {
 
   if (fs.existsSync(outputPath) && fs.statSync(outputPath).size > 100) {
     console.log(`[SKIP] ${config.slug} - image already exists`);
-    return;
+    return false;
   }
 
   for (let attempt = 1; attempt <= maxRetries; attempt++) {
@@ -119,7 +194,7 @@ async function generateImageWithRetry(config: ImageConfig, maxRetries = 3) {
         throw new Error(`File too small (${size} bytes)`);
       }
       console.log(`[OK] ${config.slug} (${Math.round(size / 1024)}KB)`);
-      return;
+      return true;
     } catch (err: any) {
       const msg = err?.message || String(err);
       console.error(`[ERROR] ${config.slug}: ${msg}`);
@@ -137,14 +212,15 @@ async function generateImageWithRetry(config: ImageConfig, maxRetries = 3) {
     }
   }
   console.error(`[FAILED] ${config.slug} after ${maxRetries} attempts`);
+  return true;
 }
 
 async function main() {
   console.log("Generating article images via Replicate (Flux Schnell)...\n");
 
   for (let i = 0; i < imageConfigs.length; i++) {
-    await generateImageWithRetry(imageConfigs[i]);
-    if (i < imageConfigs.length - 1) {
+    const called = await generateImageWithRetry(imageConfigs[i]);
+    if (called && i < imageConfigs.length - 1) {
       console.log(`  Waiting 15s before next image...`);
       await sleep(15000);
     }

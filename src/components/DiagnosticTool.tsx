@@ -47,7 +47,7 @@ function getRecommandation(th: number, personnes: number, symptomes: number): Re
       niveau: "anticalcaire",
       titre: "Un traitement léger suffit",
       description:
-        "Votre eau est modérément calcaire. Un anticalcaire (polyphosphates ou électromagnétique) peut suffire à protéger vos installations, ou un petit adoucisseur pour un confort optimal.",
+        "Votre eau est modérément calcaire. Un anticalcaire à polyphosphates peut suffire à protéger le chauffe-eau, ou un petit adoucisseur pour un confort optimal. Les appareils électroniques ou magnétiques n'ont pas fait la preuve de leur efficacité.",
       capacite: "Anticalcaire ou adoucisseur 10–15 L de résine",
       budget: "300 à 1 200 €",
       icon: "~",
@@ -193,7 +193,7 @@ export default function DiagnosticTool() {
             href="/devis"
             className="flex-1 inline-flex items-center justify-center bg-water-700 text-white px-6 py-3.5 rounded-xl hover:bg-water-800 transition-colors font-bold text-sm shadow-lg shadow-water-700/20"
           >
-            Obtenir un devis personnalisé →
+            Décrire mon projet →
           </Link>
           <button
             type="button"

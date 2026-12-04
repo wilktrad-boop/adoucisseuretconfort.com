@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Diagnostic gratuit : quel adoucisseur pour vous ?",
   description:
     "Obtenez en 2 minutes une recommandation personnalisée d'adoucisseur d'eau selon votre code postal, votre foyer et les symptômes observés. 100 % gratuit et sans engagement.",
+  alternates: { canonical: "/diagnostic" },
 };
 
 export default function DiagnosticPage() {

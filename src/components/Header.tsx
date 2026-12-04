@@ -6,7 +6,7 @@ import { useState } from "react";
 const navLinks = [
   { name: "Diagnostic", href: "/diagnostic" },
   { name: "Services", href: "/services" },
-  { name: "Zones", href: "/zone-intervention" },
+  { name: "Dureté", href: "/zone-intervention" },
   { name: "FAQ", href: "/faq" },
   { name: "Blog", href: "/blog" },
   { name: "Contact", href: "/contact" },
@@ -67,7 +67,7 @@ export default function Header() {
               href="/devis"
               className="ml-2 text-sm font-bold bg-water-600 text-white px-4 py-2 rounded-lg hover:bg-water-700 transition-colors"
             >
-              Devis gratuit
+              Mon projet
             </Link>
           </nav>
 
@@ -105,7 +105,7 @@ export default function Header() {
               className="block mt-2 text-sm font-bold bg-water-600 text-white px-3 py-2.5 rounded-lg hover:bg-water-700 transition-colors text-center"
               onClick={() => setMobileOpen(false)}
             >
-              Devis gratuit
+              Mon projet
             </Link>
           </nav>
         )}

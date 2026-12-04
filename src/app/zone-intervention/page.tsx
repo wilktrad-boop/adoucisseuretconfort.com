@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Zones d'intervention : Drôme, Ardèche, Isère",
+  title: "Dureté de l'eau : Drôme, Ardèche, Isère, Vaucluse",
   description:
-    "Nous intervenons dans toute la vallée du Rhône pour l'installation et l'entretien d'adoucisseurs d'eau. Découvrez notre zone de couverture et la dureté de l'eau près de chez vous.",
+    "Dureté de l'eau commune par commune en Drôme, Ardèche, Isère et Vaucluse : niveaux indicatifs, lecture des degrés français et quand envisager un adoucisseur.",
+  alternates: { canonical: "/zone-intervention" },
 };
 
 type City = {
@@ -110,21 +111,21 @@ export default function ZoneInterventionPage() {
               <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" />
               </svg>
-              Zones desservies
+              Vallée du Rhône
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6 leading-tight tracking-tight">
-              Nous intervenons dans{" "}
-              <span className="text-water-200">toute la vallée du Rhône</span>
+              La dureté de l&apos;eau{" "}
+              <span className="text-water-200">dans la vallée du Rhône</span>
             </h1>
             <p className="text-lg md:text-xl text-water-100 max-w-2xl mx-auto mb-10 leading-relaxed">
-              Drôme, Ardèche, Isère, Vaucluse : découvrez la dureté de l&apos;eau
-              dans votre commune et nos solutions adaptées.
+              Drôme, Ardèche, Isère, Vaucluse : repérez le niveau de calcaire
+              de votre commune et voyez si un adoucisseur se justifie.
             </p>
             <Link
-              href="/devis"
+              href="/diagnostic"
               className="inline-flex items-center justify-center bg-white text-water-800 px-8 py-3.5 rounded-xl hover:bg-water-50 transition-colors font-bold text-sm shadow-lg shadow-water-900/20"
             >
-              Demander un devis pour ma commune
+              Faire le diagnostic de mon eau
             </Link>
           </div>
         </div>
@@ -134,10 +135,10 @@ export default function ZoneInterventionPage() {
       <section className="max-w-6xl mx-auto px-4 -mt-10 relative z-10">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           {[
-            { value: "4", label: "Départements couverts" },
-            { value: "25+", label: "Communes desservies" },
-            { value: "24h", label: "Délai de réponse" },
-            { value: "500+", label: "Installations réalisées" },
+            { value: "4", label: "Départements" },
+            { value: "23", label: "Communes repères" },
+            { value: "15 °f", label: "Seuil d'une eau calcaire" },
+            { value: "25 °f", label: "Adoucisseur conseillé au-delà" },
           ].map((s) => (
             <div
               key={s.label}
@@ -174,7 +175,7 @@ export default function ZoneInterventionPage() {
             {/* Liste des villes */}
             <div className="p-6 md:p-8">
               <h3 className="font-bold text-gray-900 mb-4 text-sm uppercase tracking-wider">
-                Communes desservies
+                Dureté indicative par commune
               </h3>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
                 {dept.cities.map((city) => {
@@ -208,15 +209,26 @@ export default function ZoneInterventionPage() {
             Votre commune n&apos;apparaît pas dans la liste ?
           </h3>
           <p className="text-water-700 mb-5 max-w-xl mx-auto">
-            Nous intervenons aussi dans d&apos;autres communes de la vallée du Rhône.
-            Contactez-nous pour vérifier si votre adresse est dans notre zone.
+            Les valeurs ci-dessus sont indicatives et varient selon le réseau. Le chiffre
+            officiel de votre commune figure dans les résultats du contrôle sanitaire publiés
+            par le ministère de la Santé, ou sur votre facture d&apos;eau.
           </p>
-          <Link
-            href="/contact"
-            className="inline-flex items-center justify-center bg-water-700 text-white px-6 py-3 rounded-xl hover:bg-water-800 transition-colors font-bold text-sm"
-          >
-            Nous contacter
-          </Link>
+          <div className="flex flex-col sm:flex-row gap-3 justify-center">
+            <a
+              href="https://sante.gouv.fr/sante-et-environnement/eaux/eau"
+              target="_blank"
+              rel="noopener"
+              className="inline-flex items-center justify-center bg-water-700 text-white px-6 py-3 rounded-xl hover:bg-water-800 transition-colors font-bold text-sm"
+            >
+              Qualité de l&apos;eau par commune
+            </a>
+            <Link
+              href="/blog/durete-eau-comment-mesurer"
+              className="inline-flex items-center justify-center bg-white text-water-800 border border-water-200 px-6 py-3 rounded-xl hover:bg-water-50 transition-colors font-bold text-sm"
+            >
+              Mesurer la dureté soi-même
+            </Link>
+          </div>
         </div>
       </section>
 
@@ -249,16 +261,17 @@ export default function ZoneInterventionPage() {
       <section className="py-16">
         <div className="max-w-4xl mx-auto px-4 text-center">
           <h2 className="text-2xl md:text-3xl font-extrabold text-gray-900 mb-4 tracking-tight">
-            Une installation près de chez vous ?
+            Votre eau est dure ?
           </h2>
           <p className="text-gray-500 mb-8 max-w-xl mx-auto">
-            Obtenez un devis gratuit adapté à la dureté de l&apos;eau de votre commune et à votre logement.
+            Décrivez votre logement et votre projet : nous vous répondons par email avec des
+            conseils adaptés à la dureté de l&apos;eau de votre commune.
           </p>
           <Link
             href="/devis"
             className="inline-flex items-center justify-center bg-water-700 text-white px-8 py-3.5 rounded-xl hover:bg-water-800 transition-colors font-bold text-sm shadow-lg shadow-water-700/20"
           >
-            Demander un devis gratuit
+            Décrire mon projet
           </Link>
         </div>
       </section>

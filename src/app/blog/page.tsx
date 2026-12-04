@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: "Blog — Tous nos articles",
   description:
     "Retrouvez tous nos articles sur les adoucisseurs d'eau, la plomberie, le chauffage et le confort de la maison.",
+  alternates: { canonical: "/blog" },
 };
 
 export default async function BlogPage({

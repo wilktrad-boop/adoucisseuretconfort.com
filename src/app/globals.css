@@ -66,7 +66,7 @@ body {
   position: relative;
 }
 
-.prose li::before {
+.prose ul > li::before {
   content: "";
   position: absolute;
   left: 0;
@@ -92,6 +92,63 @@ body {
 .prose strong {
   font-weight: 700;
   color: #0c4a6e;
+}
+
+.prose ol {
+  list-style: decimal;
+  padding-left: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.prose ol > li {
+  padding-left: 0.25rem;
+}
+
+.prose ol > li::marker {
+  color: #0284c7;
+  font-weight: 700;
+}
+
+.prose li > p {
+  margin-bottom: 0.5rem;
+}
+
+.prose .table-wrap {
+  overflow-x: auto;
+  margin: 1.5rem 0;
+}
+
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.prose th,
+.prose td {
+  border: 1px solid #e0f2fe;
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+  color: #374151;
+}
+
+.prose th {
+  background: #f0f9ff;
+  color: #0c4a6e;
+  font-weight: 700;
+}
+
+.prose blockquote {
+  border-left: 4px solid #7dd3fc;
+  background: #f0f9ff;
+  padding: 0.75rem 1rem;
+  margin: 1.5rem 0;
+}
+
+.prose h2,
+.prose h3 {
+  scroll-margin-top: 6rem;
 }
 
 /* Hero gradient */

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { FORMSPREE_ENDPOINT } from "@/lib/site";
 
 const SERVICES = [
   "Installation d'adoucisseur",
@@ -58,7 +59,7 @@ export default function DevisForm() {
     setError("");
 
     try {
-      const res = await fetch("https://formspree.io/f/xjgpnpva", {
+      const res = await fetch(FORMSPREE_ENDPOINT, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -89,8 +90,8 @@ export default function DevisForm() {
         </div>
         <h2 className="text-2xl font-extrabold text-water-900 mb-2">Demande envoyée !</h2>
         <p className="text-water-700">
-          Merci {form.prenom} ! Nous avons bien reçu votre demande de devis et vous recontacterons
-          sous 24h à l&apos;adresse <strong>{form.email}</strong>.
+          Merci {form.prenom} ! Nous avons bien reçu votre demande et vous répondrons
+          à l&apos;adresse <strong>{form.email}</strong>.
         </p>
       </div>
     );
@@ -259,11 +260,13 @@ export default function DevisForm() {
             Envoi en cours...
           </>
         ) : (
-          "Envoyer ma demande de devis"
+          "Envoyer ma demande"
         )}
       </button>
       <p className="text-xs text-gray-400 text-center">
-        Devis gratuit et sans engagement. Réponse sous 24h.
+        Gratuit et sans engagement. Vos données servent uniquement à répondre à votre demande et
+        ne sont ni vendues ni transmises à des tiers (
+        <a href="/confidentialite" className="underline">confidentialité</a>).
       </p>
     </form>
   );

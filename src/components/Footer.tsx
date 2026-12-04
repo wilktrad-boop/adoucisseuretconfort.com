@@ -16,8 +16,8 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-water-200 text-sm leading-relaxed max-w-sm">
-              Votre guide de r&eacute;f&eacute;rence pour le traitement de l&apos;eau et le confort de votre habitat.
-              Conseils d&apos;experts, comparatifs et solutions pour vivre mieux au quotidien.
+              Guide ind&eacute;pendant sur le traitement de l&apos;eau et le confort de la maison :
+              adoucisseurs, plomberie, chauffage. Prix et r&eacute;glementation v&eacute;rifi&eacute;s et dat&eacute;s.
             </p>
           </div>
 
@@ -37,6 +37,8 @@ export default function Footer() {
               <li><Link href="/a-propos" className="text-water-300 hover:text-white transition-colors">&Agrave; propos</Link></li>
               <li><Link href="/contact" className="text-water-300 hover:text-white transition-colors">Contact</Link></li>
               <li><Link href="/blog" className="text-water-300 hover:text-white transition-colors">Tous les articles</Link></li>
+              <li><Link href="/mentions-legales" className="text-water-300 hover:text-white transition-colors">Mentions l&eacute;gales</Link></li>
+              <li><Link href="/confidentialite" className="text-water-300 hover:text-white transition-colors">Confidentialit&eacute;</Link></li>
             </ul>
           </div>
         </div>

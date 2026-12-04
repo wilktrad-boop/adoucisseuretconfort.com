@@ -16,7 +16,8 @@ export const metadata: Metadata = {
   },
   description:
     "Guide complet sur les adoucisseurs d'eau, le traitement du calcaire et le confort de votre maison. Conseils, comparatifs et astuces.",
-  metadataBase: new URL("https://adoucisseuretconfort.com"),
+  metadataBase: new URL("https://www.adoucisseuretconfort.com"),
+  alternates: { canonical: "/" },
   openGraph: {
     siteName: "Adoucisseur et Confort",
     locale: "fr_FR",

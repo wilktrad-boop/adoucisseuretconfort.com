@@ -6,6 +6,7 @@ interface ArticleCardProps {
   title: string;
   description: string;
   date: string;
+  updated?: string;
   category: string;
   image?: string;
 }
@@ -22,6 +23,7 @@ export default function ArticleCard({
   title,
   description,
   date,
+  updated,
   category,
   image,
 }: ArticleCardProps) {
@@ -49,7 +51,7 @@ export default function ArticleCard({
             {category}
           </span>
           <time className="text-xs text-gray-400 font-medium">
-            {new Date(date).toLocaleDateString("fr-FR", {
+            {new Date(updated || date).toLocaleDateString("fr-FR", {
               day: "numeric",
               month: "short",
               year: "numeric",

@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: "FAQ : toutes vos questions sur l'adoucisseur d'eau",
   description:
     "Réponses aux questions fréquentes sur l'installation, l'entretien, le prix et le fonctionnement d'un adoucisseur d'eau. Tout ce qu'il faut savoir avant d'équiper votre maison.",
+  alternates: { canonical: "/faq" },
 };
 
 const categories: FaqCategory[] = [
@@ -184,7 +185,6 @@ export default function FaqPage() {
     <>
       <script
         type="application/ld+json"
-        // eslint-disable-next-line react/no-danger
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
 
@@ -224,8 +224,8 @@ export default function FaqPage() {
             Une autre question ?
           </h2>
           <p className="text-water-700 mb-8 max-w-xl mx-auto">
-            Nos experts répondent à toutes vos interrogations sous 24h. N&apos;hésitez pas à nous
-            contacter pour un conseil personnalisé.
+            Écrivez-nous : nous répondons par email à toutes les questions sur le
+            traitement de l&apos;eau et le confort de la maison.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link
@@ -238,7 +238,7 @@ export default function FaqPage() {
               href="/devis"
               className="inline-flex items-center justify-center bg-white text-water-700 border border-water-200 px-8 py-3.5 rounded-xl hover:bg-water-50 transition-colors font-bold text-sm"
             >
-              Demander un devis
+              Décrire mon projet
             </Link>
           </div>
         </div>
