@@ -32,6 +32,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fr" className={`${geistSans.variable} h-full antialiased`}>
+      <head>
+        <script src="https://mesure.timevo.io/api/script.js" data-site-id="62390e8d360b" defer />
+      </head>
       <body className="min-h-full flex flex-col bg-white text-gray-900 font-sans">
         <Header />
         <main className="flex-1">{children}</main>
