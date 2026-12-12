@@ -63,4 +63,6 @@ Les prix sont similaires à la moyenne nationale :
 - **Entretien annuel** : 100 à 250 €
 - **[Sel régénérant](/blog/sel-adoucisseur-choisir)** : 60 à 100 € par an
 
+Pour le détail du prix, de la pose et de la demande de devis dans la Drôme, consultez ce [guide de l'adoucisseur d'eau à Valence](https://valence-adoucisseur.fr/).
+
 L'investissement est généralement amorti en 3 à 5 ans grâce aux économies réalisées sur l'énergie, les produits ménagers et la longévité des appareils.
