@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { FORMSPREE_ENDPOINT } from "@/lib/site";
+import { compterDemande } from "@/lib/suivi";
 
 const FIELD =
   "w-full border border-gray-300 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-water-500 focus:border-transparent transition";
@@ -23,6 +24,7 @@ export default function ContactForm() {
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({ ...form, _subject: "Contact adoucisseuretconfort.com" }),
       });
+      if (res.ok) compterDemande("contact");
       setStatus(res.ok ? "sent" : "error");
     } catch {
       setStatus("error");

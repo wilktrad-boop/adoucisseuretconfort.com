@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { FORMSPREE_ENDPOINT } from "@/lib/site";
+import { compterDemande } from "@/lib/suivi";
 
 const SERVICES = [
   "Installation d'adoucisseur",
@@ -69,6 +70,7 @@ export default function DevisForm() {
       });
 
       if (res.ok) {
+        compterDemande("devis");
         setSubmitted(true);
       } else {
         setError("Une erreur est survenue. Veuillez réessayer ou nous contacter par email.");
